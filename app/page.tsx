@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Button } from "@/components/ui/button";
 
 export default function HomePage() {
   return (
@@ -12,8 +13,12 @@ export default function HomePage() {
           We architect, build, and scale SaaS platforms, full‑stack apps, and ML/AI integrations. From MVP to enterprise, we ship fast.
         </p>
         <div className="flex items-center justify-center gap-4">
-          <Link href="/contact" className="btn-primary">Start a project</Link>
-          <Link href="/case-studies" className="btn-secondary">Case studies</Link>
+          <Button asChild>
+            <a href="/contact">Start a project</a>
+          </Button>
+          <Button variant="outline" asChild>
+            <a href="/case-studies">Case studies</a>
+          </Button>
         </div>
       </section>
 
